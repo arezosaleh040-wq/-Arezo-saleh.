@@ -1,8 +1,6 @@
 {
-  "appId": "ir.arezosaleh.shahrbazigooshha",
-  "appName": "شهر بازیگوش‌ها",
-  "webDir": ".",
-  "server": {
-    "androidScheme": "https"
-  }
+  "appId": "ir.arezosaleh.shahrkalemat",
+  "appName": "شهر کلمات فارسی",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
 }
