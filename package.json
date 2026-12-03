@@ -1,0 +1,17 @@
+{
+  "name": "shahr-bazigooshha",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Persian grade two learning game",
+  "scripts": {
+    "android": "npx cap sync android",
+    "build": "node -e \"console.log('Static app ready')\""
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
