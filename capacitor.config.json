@@ -1,0 +1,8 @@
+{
+  "appId": "ir.arezosaleh.shahrbazigooshha",
+  "appName": "شهر بازیگوش‌ها",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  }
+}
