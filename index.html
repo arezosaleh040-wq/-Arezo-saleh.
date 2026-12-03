@@ -2,8 +2,8 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#6755d9"><meta name="description" content="شهر بازیگوش‌ها؛ بازی آموزشی فارسی، ریاضی و علوم برای کلاس دوم">
-<title>شهر بازیگوش‌ها | ماجراجویی یادگیری</title>
+<meta name="theme-color" content="#6755d9"><meta name="description" content="شهر کلمات فارسی؛ ماجراجویی آموزشی واژه‌ها برای پایه دوم دبستان">
+<title>شهر کلمات فارسی | ماجراجویی واژه‌ها</title>
 <link rel="manifest" href="manifest.webmanifest">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap');
@@ -19,13 +19,13 @@ button{font:inherit;border:0;cursor:pointer} .app{max-width:980px;margin:auto;pa
 @media(max-width:620px){.worlds{grid-template-columns:1fr}.world{min-height:0;display:grid;grid-template-columns:60px 1fr;align-items:center;text-align:right;column-gap:12px}.world .emoji{grid-row:span 3}.world button{justify-self:start}.hero .mascot{font-size:62px;left:12px}.hero{padding:20px}.answers{gap:9px}.answer{font-size:19px;padding:14px 6px}}
 </style></head>
 <body><main class="app">
-<header class="top"><div class="brand"><div class="logo">🎒</div><span>شهر بازیگوش‌ها</span></div><div class="stats"><div class="pill">⭐ <b id="stars">۰</b></div><div class="pill">🏅 <b id="best">۰</b></div></div></header>
-<section class="hero"><h1>سلام قهرمان کوچولو! 🌈</h1><p>با بازی و ماجراجویی، فارسی و ریاضی و علوم را یاد بگیر. هر پاسخ درست یک ستاره برایت دارد!</p><div class="mascot">🦊</div></section>
+<header class="top"><div class="brand"><div class="logo">🎒</div><span>شهر کلمات فارسی</span></div><div class="stats"><div class="pill">⭐ <b id="stars">۰</b></div><div class="pill">🏅 <b id="best">۰</b></div></div></header>
+<section class="hero"><h1>به شهر کلمات فارسی خوش آمدی! 🌈</h1><p>در کوچه‌های رنگارنگ واژه‌ها سفر کن، بخوان، کشف کن، درست بنویس و با هر تلاش یک ستاره به دست بیاور!</p><div class="mascot">🦊</div></section>
 <div id="home"><h2 class="section-title">🌟 سرزمینت را انتخاب کن</h2><section class="worlds">
 <article class="world"><div class="emoji">📚</div><h3>جنگل واژه‌ها</h3><p>املای درست و واژه‌شناسی</p><button onclick="start('fa')">شروع بازی</button></article>
 <article class="world"><div class="emoji">🔢</div><h3>جزیره ریاضی</h3><p>جمع و تفریق و زوج و فرد</p><button onclick="start('math')">شروع بازی</button></article>
 <article class="world"><div class="emoji">🌱</div><h3>آزمایشگاه علوم</h3><p>دانستنی‌های طبیعت</p><button onclick="start('science')">شروع بازی</button></article>
-</section><div class="bottom">آماده‌ای چیزهای تازه کشف کنی؟ 💫</div></div>
+</section><div class="bottom">یک ماجراجویی شیرین برای یادگیری فارسی آغاز می‌شود! 💫</div></div>
 <section id="game" class="panel" hidden><button class="back" onclick="goHome()">← بازگشت به شهر</button><div class="progress"><span id="bar"></span></div><div class="hint" id="round">مرحله ۱ از ۵</div><div class="question" id="question"></div><div class="answers" id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div><button id="next" class="primary next" hidden onclick="nextQuestion()">سؤال بعدی ←</button></section>
 </main>
 <script>
