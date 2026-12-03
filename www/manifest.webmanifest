@@ -1,0 +1,11 @@
+{
+  "name": "شهر کلمات فارسی",
+  "short_name": "شهر کلمات",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#dff5ff",
+  "theme_color": "#4c3ba8",
+  "description": "بازی آموزشی فارسی دوم دبستان"
+}
