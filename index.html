@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#6755d9"><meta name="description" content="شهر بازیگوش‌ها؛ بازی آموزشی فارسی، ریاضی و علوم برای کلاس دوم">
+<title>شهر بازیگوش‌ها | ماجراجویی یادگیری</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap');
+:root{--ink:#25234a;--purple:#6857db;--pink:#ff729e;--yellow:#ffd45e;--mint:#69d9bd;--sky:#dff5ff}
+*{box-sizing:border-box}body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;color:var(--ink);background:linear-gradient(145deg,#b8eaff,#e9e2ff 55%,#ffe4ee);min-height:100vh}
+button{font:inherit;border:0;cursor:pointer} .app{max-width:980px;margin:auto;padding:16px 16px 34px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:clamp(20px,4vw,30px)}.logo{width:54px;height:54px;border-radius:18px;background:linear-gradient(140deg,#ffdf68,#ff8eaa);display:grid;place-items:center;font-size:30px;box-shadow:0 6px 0 #d87594}
+.stats{display:flex;gap:8px}.pill{background:#ffffffd9;border:2px solid #fff;border-radius:18px;padding:8px 13px;font-weight:800;box-shadow:0 4px 12px #7465ad20}
+.hero{margin:22px 0 16px;background:linear-gradient(120deg,#6656d8,#9675ed);color:white;border-radius:28px;padding:24px;position:relative;overflow:hidden;box-shadow:0 10px 0 #4c40ad}.hero:after{content:"☁️  ✨  ☁️";position:absolute;left:15px;top:15px;font-size:28px;opacity:.8}.hero h1{font-size:clamp(25px,5vw,39px);margin:0 0 8px}.hero p{margin:0;max-width:620px;line-height:2}.hero .mascot{position:absolute;left:30px;bottom:-12px;font-size:88px;filter:drop-shadow(0 5px 2px #46369a55)}
+.section-title{font-size:21px;font-weight:900;margin:22px 4px 12px}.worlds{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.world{background:#fff;border-radius:24px;padding:16px;text-align:center;box-shadow:0 7px 0 #c6c1e9;transition:.15s;min-height:178px}.world:active{transform:translateY(4px);box-shadow:0 3px 0 #c6c1e9}.world .emoji{font-size:48px}.world h3{margin:4px 0;font-size:19px}.world p{font-size:13px;margin:3px 0 10px;color:#686583}.world button,.primary{background:var(--yellow);color:#4b3b76;border-radius:14px;padding:9px 16px;font-weight:900;box-shadow:0 4px 0 #e7b53e}.world:nth-child(2) button{background:#8ee7d0;box-shadow:0 4px 0 #52b89f}.world:nth-child(3) button{background:#ff9fbd;box-shadow:0 4px 0 #df6e94}
+.bottom{margin-top:22px;text-align:center;color:#5d568b;font-size:13px}
+.panel{background:#fff;border-radius:28px;padding:22px;box-shadow:0 8px 0 #c6c1e9;margin-top:18px}.back{background:#eeeaff;color:#5a4cc0;border-radius:12px;padding:8px 13px;font-weight:800}.question{font-size:clamp(22px,5vw,32px);font-weight:900;text-align:center;margin:22px 0}.hint{text-align:center;color:#77718f}.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px auto;max-width:600px}.answer{background:#f1efff;border:3px solid #ded9ff;border-radius:18px;padding:17px 10px;font-size:22px;font-weight:900;color:#4c4388}.answer:active{transform:scale(.98)}.feedback{text-align:center;font-size:18px;font-weight:900;min-height:34px}.next{display:block;margin:10px auto}.progress{height:12px;background:#eee;border-radius:20px;overflow:hidden;margin:12px 0}.progress span{display:block;height:100%;background:linear-gradient(90deg,#69d9bd,#6857db);width:0;transition:.3s}
+@media(max-width:620px){.worlds{grid-template-columns:1fr}.world{min-height:0;display:grid;grid-template-columns:60px 1fr;align-items:center;text-align:right;column-gap:12px}.world .emoji{grid-row:span 3}.world button{justify-self:start}.hero .mascot{font-size:62px;left:12px}.hero{padding:20px}.answers{gap:9px}.answer{font-size:19px;padding:14px 6px}}
+</style></head>
+<body><main class="app">
+<header class="top"><div class="brand"><div class="logo">🎒</div><span>شهر بازیگوش‌ها</span></div><div class="stats"><div class="pill">⭐ <b id="stars">۰</b></div><div class="pill">🏅 <b id="best">۰</b></div></div></header>
+<section class="hero"><h1>سلام قهرمان کوچولو! 🌈</h1><p>با بازی و ماجراجویی، فارسی و ریاضی و علوم را یاد بگیر. هر پاسخ درست یک ستاره برایت دارد!</p><div class="mascot">🦊</div></section>
+<div id="home"><h2 class="section-title">🌟 سرزمینت را انتخاب کن</h2><section class="worlds">
+<article class="world"><div class="emoji">📚</div><h3>جنگل واژه‌ها</h3><p>املای درست و واژه‌شناسی</p><button onclick="start('fa')">شروع بازی</button></article>
+<article class="world"><div class="emoji">🔢</div><h3>جزیره ریاضی</h3><p>جمع و تفریق و زوج و فرد</p><button onclick="start('math')">شروع بازی</button></article>
+<article class="world"><div class="emoji">🌱</div><h3>آزمایشگاه علوم</h3><p>دانستنی‌های طبیعت</p><button onclick="start('science')">شروع بازی</button></article>
+</section><div class="bottom">آماده‌ای چیزهای تازه کشف کنی؟ 💫</div></div>
+<section id="game" class="panel" hidden><button class="back" onclick="goHome()">← بازگشت به شهر</button><div class="progress"><span id="bar"></span></div><div class="hint" id="round">مرحله ۱ از ۵</div><div class="question" id="question"></div><div class="answers" id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div><button id="next" class="primary next" hidden onclick="nextQuestion()">سؤال بعدی ←</button></section>
+</main>
+<script>
+const data={
+fa:[
+{q:"کدام واژه درست نوشته شده است؟",a:["لطفاً","لفطن","لطفن","لوطفا"],c:0},
+{q:"کدام واژه با «مدرسه» هم‌خانواده نیست؟",a:["مدرس","تدریس","دانش‌آموز","مدارس"],c:2},
+{q:"جای خالی را کامل کن: پرنده در آسمان ...",a:["پرواز می‌کند","شنا می‌کند","می‌روید","می‌خواند"],c:0},
+{q:"کدام واژه نشانه‌ی جمع دارد؟",a:["کتاب‌ها","کتاب","کتابی","کتابم"],c:0},
+{q:"کدام جمله نشانه‌ی پرسش دارد؟",a:["امروز هوا خوب است.","نام تو چیست؟","چه روز زیبایی!","من کتاب می‌خوانم."],c:1}],
+math:[
+{q:"۲۴ + ۱۳ چند می‌شود؟",a:["۳۵","۳۷","۳۸","۳۶"],c:1},
+{q:"۴۸ − ۱۶ چند می‌شود؟",a:["۳۲","۳۴","۳۱","۳۶"],c:0},
+{q:"کدام عدد زوج است؟",a:["۱۵","۲۱","۲۸","۳۳"],c:2},
+{q:"عدد بعدی چیست؟ ۵، ۱۰، ۱۵، ...",a:["۱۶","۱۸","۲۰","۲۵"],c:2},
+{q:"۳ دسته‌ی ۴تایی چندتا می‌شود؟",a:["۷","۱۰","۱۲","۱۴"],c:2}],
+science:[
+{q:"کدام کار به هوای سالم کمک می‌کند؟",a:["کاشت درخت","سوزاندن زباله","دود کردن","قطع درختان"],c:0},
+{q:"گیاه برای رشد به چه چیزی نیاز دارد؟",a:["آب و نور","فقط سنگ","پلاستیک","دود"],c:0},
+{q:"زمین به دور چه چیزی می‌چرخد؟",a:["ماه","خورشید","مریخ","ابر"],c:1},
+{q:"کدام صدا هشداردهنده است؟",a:["صدای آژیر خطر","صدای لالایی","صدای باران آرام","صدای پرنده"],c:0},
+{q:"آب سالم چه ویژگی‌ای دارد؟",a:["پاک و بدون آلودگی","پر از زباله","بدبو","کدر و آلوده"],c:0}]
+};
+const names={fa:"جنگل واژه‌ها",math:"جزیره ریاضی",science:"آزمایشگاه علوم"};
+let mode="fa",index=0,score=0,locked=false;
+let stars=Number(localStorage.getItem("stars")||0),best=Number(localStorage.getItem("best")||0);
+const faNum=n=>String(n).replace(/[0-9]/g,d=>"۰۱۲۳۴۵۶۷۸۹"[d]);
+function stats(){document.getElementById("stars").textContent=faNum(stars);document.getElementById("best").textContent=faNum(best)}
+function start(m){mode=m;index=0;score=0;locked=false;document.getElementById("home").hidden=true;document.getElementById("game").hidden=false;showQuestion()}
+function goHome(){document.getElementById("game").hidden=true;document.getElementById("home").hidden=false;stats()}
+function showQuestion(){locked=false;let item=data[mode][index];document.getElementById("round").textContent=names[mode]+" • مرحله "+faNum(index+1)+" از ۵";document.getElementById("bar").style.width=(index/5*100)+"%";document.getElementById("question").textContent=item.q;document.getElementById("feedback").textContent="";document.getElementById("next").hidden=true;let box=document.getElementById("answers");box.innerHTML="";item.a.forEach((v,i)=>{let b=document.createElement("button");b.className="answer";b.textContent=v;b.onclick=()=>choose(i,b);box.appendChild(b)})}
+function choose(i,btn){if(locked)return;locked=true;let item=data[mode][index];if(i===item.c){score++;stars++;best=Math.max(best,score);localStorage.setItem("stars",stars);localStorage.setItem("best",best);document.getElementById("feedback").textContent="آفرین! پاسخ درست بود ⭐";document.getElementById("feedback").style.color="#179b79";beep(true)}else{document.getElementById("feedback").textContent="تلاش خوبی بود! پاسخ درست: "+item.a[item.c];document.getElementById("feedback").style.color="#d36a83";beep(false)}document.querySelectorAll(".answer").forEach((b,j)=>{b.disabled=true;if(j===item.c)b.style.background="#d8f8e9";else if(j===i)b.style.background="#ffe0e8"});stats();document.getElementById("next").hidden=false;document.getElementById("next").textContent=index===4?"دیدن نتیجه 🏆":"سؤال بعدی ←"}
+function nextQuestion(){if(index<4){index++;showQuestion();return}document.getElementById("bar").style.width="100%";document.getElementById("question").textContent="ماجراجویی تمام شد! 🎉";document.getElementById("answers").innerHTML='<div style="grid-column:1/-1;text-align:center;font-size:28px">⭐ '+faNum(score)+' از ۵ ستاره</div>';document.getElementById("feedback").textContent=score>=4?"فوق‌العاده بودی، قهرمان!":"آفرین به تلاش تو! دوباره امتحان کن.";document.getElementById("next").textContent="بازگشت به شهر";document.getElementById("next").onclick=()=>{document.getElementById("next").onclick=nextQuestion;goHome()}}
+function beep(ok){try{let c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();o.connect(g);g.connect(c.destination);o.frequency.value=ok?660:220;g.gain.value=.08;o.start();o.stop(c.currentTime+.12)}catch(e){}}
+stats();
+if("serviceWorker"in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+</script></body></html>
