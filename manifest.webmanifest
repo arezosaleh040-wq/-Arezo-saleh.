@@ -1,0 +1,11 @@
+{
+  "name": "شهر بازیگوش‌ها",
+  "short_name": "بازیگوش‌ها",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#dff5ff",
+  "theme_color": "#6755d9",
+  "description": "بازی آموزشی کلاس دوم"
+}
