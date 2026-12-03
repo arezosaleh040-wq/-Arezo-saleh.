@@ -1,11 +1,12 @@
 {
-  "name": "shahr-bazigooshha",
+  "name": "shahr-kalemat-farsi",
   "version": "1.0.0",
   "private": true,
   "description": "Persian grade two learning game",
   "scripts": {
-    "android": "npx cap sync android",
-    "build": "node -e \"console.log('Static app ready')\""
+    "android:add": "cap add android",
+    "android:sync": "cap sync android",
+    "android:build": "cd android && ./gradlew assembleDebug"
   },
   "dependencies": {
     "@capacitor/android": "^7.4.3",
