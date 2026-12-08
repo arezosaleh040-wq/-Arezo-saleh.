@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#050505">
+<title>آزمون دوم</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@600;700;800;900&display=swap');
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;min-height:100%;font-family:Vazirmatn,Tahoma,sans-serif}
+body{overflow:hidden;background:#030303}
+.intro{position:fixed;inset:0;z-index:10;display:grid;place-items:center;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 50% 45%,rgba(119,91,224,.48),transparent 42%),radial-gradient(ellipse at 15% 85%,rgba(255,93,185,.15),transparent 35%),linear-gradient(145deg,#090722 0%,#171044 48%,#25135c 100%);opacity:1;visibility:visible;transition:opacity 1.8s cubic-bezier(.2,.7,.2,1),visibility 1.8s}
+.intro:before,.intro:after{content:"";position:absolute;z-index:-1;left:50%;top:50%;border:1px solid rgba(211,197,255,.15);border-radius:50%;transform:translate(-50%,-50%);width:min(88vw,88vh);aspect-ratio:1;box-shadow:0 0 70px rgba(153,119,255,.08),inset 0 0 70px rgba(153,119,255,.06)}
+.intro:after{width:min(112vw,112vh);border-color:rgba(255,212,239,.08)}
+.ambient{position:absolute;z-index:-1;width:42vmin;height:42vmin;border-radius:50%;filter:blur(75px);opacity:.28;will-change:transform}
+.ambient.a{background:#a36cff;left:12%;top:12%;animation:driftA 8s ease-in-out infinite alternate}
+.ambient.b{background:#ff66b6;right:10%;bottom:8%;animation:driftB 9s ease-in-out infinite alternate}
+@keyframes driftA{to{transform:translate(10vw,8vh) scale(1.25)}}
+@keyframes driftB{to{transform:translate(-8vw,-7vh) scale(1.2)}}
+.sparkles{position:absolute;inset:0;pointer-events:none}
+.spark{position:absolute;color:#fff3b0;opacity:0;animation:twinkle 3s ease-in-out infinite;will-change:transform,opacity}
+@keyframes twinkle{0%,100%{opacity:.12;transform:scale(.65) rotate(0)}50%{opacity:1;transform:scale(1.25) rotate(55deg)}}
+.center{position:relative;z-index:2;width:100%;padding:20px;text-align:center}
+.words{display:flex;align-items:center;justify-content:center;gap:clamp(8px,2.7vw,26px);flex-wrap:wrap;direction:rtl}
+.word{display:inline-block;white-space:nowrap;font-size:clamp(54px,13vw,122px);font-weight:900;line-height:1.55;letter-spacing:-3px;opacity:0;transform:translate3d(0,55px,0) scale(.72);filter:blur(12px);will-change:transform,opacity,filter}
+.word.one{color:#fff;text-shadow:0 3px 0 #45368f,0 0 8px #fff,0 0 24px #c8baff,0 0 58px #9b75ff;animation:wordReveal 1.45s cubic-bezier(.16,1,.3,1) .65s forwards}
+.word.two{color:#ffe99a;text-shadow:0 3px 0 #9c4d91,0 0 10px #fff3c9,0 0 28px #ff9bd2,0 0 65px #ff6fc7;animation:wordReveal 1.45s cubic-bezier(.16,1,.3,1) 2.05s forwards}
+@keyframes wordReveal{0%{opacity:0;transform:translate3d(0,55px,0) scale(.72);filter:blur(12px)}65%{opacity:1;transform:translate3d(0,-7px,0) scale(1.07);filter:blur(0)}100%{opacity:1;transform:translate3d(0,0,0) scale(1);filter:blur(0)}}
+.underline{height:4px;width:0;max-width:76vw;margin:4px auto 0;border-radius:10px;background:linear-gradient(90deg,transparent,#fff,#ffe69a,#ff9bd2,#fff,transparent);box-shadow:0 0 12px #fff,0 0 30px #c6a5ff;animation:lineGrow 1.2s ease-out 3.35s forwards}
+@keyframes lineGrow{to{width:390px}}
+.shine{position:absolute;top:0;left:-35%;width:22%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);transform:skewX(-20deg);opacity:0;animation:sweep 1.6s ease-in-out 4s forwards;pointer-events:none}
+@keyframes sweep{0%{left:-35%;opacity:0}20%{opacity:1}100%{left:115%;opacity:0}}
+.intro.leave{opacity:0;visibility:hidden;pointer-events:none}
+main{min-height:100vh;min-height:100dvh;background:radial-gradient(ellipse at 50% -20%,rgba(255,255,255,.045),transparent 55%),linear-gradient(160deg,#090909 0%,#030303 55%,#080808 100%);position:relative;overflow:hidden}
+main:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 0%,rgba(255,255,255,.012) 48%,transparent 100%)}
+@media(max-width:480px){.word{letter-spacing:-2px}.words{gap:4px}.underline{margin-top:0}}
+@media(prefers-reduced-motion:reduce){.ambient,.spark,.word,.underline,.shine{animation:none!important}.word{opacity:1;filter:none;transform:none}.underline{width:min(390px,76vw)}}
+</style>
+</head>
+<body>
+<div class="intro" id="intro" aria-label="آزمون دوم">
+<div class="ambient a"></div><div class="ambient b"></div>
+<div class="sparkles" aria-hidden="true">
+<span class="spark" style="top:16%;left:17%;font-size:27px;animation-delay:.2s">✦</span>
+<span class="spark" style="top:23%;right:15%;font-size:20px;animation-delay:1s">✧</span>
+<span class="spark" style="bottom:20%;left:23%;font-size:23px;animation-delay:1.5s">✦</span>
+<span class="spark" style="bottom:17%;right:20%;font-size:29px;animation-delay:.7s">✧</span>
+<span class="spark" style="top:49%;left:8%;font-size:16px;animation-delay:1.8s">✦</span>
+<span class="spark" style="top:55%;right:8%;font-size:18px;animation-delay:.4s">✦</span>
+<span class="spark" style="top:12%;right:38%;font-size:13px;animation-delay:1.2s">✧</span>
+<span class="spark" style="bottom:12%;left:43%;font-size:15px;animation-delay:2s">✦</span>
+</div>
+<div class="center"><div class="words"><span class="word one">آزمون</span><span class="word two">دوم</span></div><div class="underline"></div></div>
+<div class="shine"></div>
+</div>
+<main aria-label="صفحهٔ خالی"></main>
+<script>
+(function(){'use strict';const intro=document.getElementById('intro');window.setTimeout(function(){intro.classList.add('leave');},7600);window.setTimeout(function(){if(intro&&intro.parentNode)intro.parentNode.removeChild(intro);document.body.style.overflow='auto';},9500);})();
+</script>
+</body>
+</html>
